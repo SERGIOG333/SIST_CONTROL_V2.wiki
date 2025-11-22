@@ -1,2 +1,0 @@
-SistControl V2 es un sistema completo de gestión escolar desarrollado para instituciones educativas que necesitan administrar de manera eficiente estudiantes, profesores, cursos y toda la información académica de su institución.
-El sistema cuenta con una interfaz web intuitiva y responsive, un backend robusto con API REST, autenticación segura mediante JWT (JSON Web Tokens), y una base de datos MySQL optimizada para el manejo de grandes volúmenes de información educativa.
